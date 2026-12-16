@@ -39,7 +39,7 @@ Place the file at profile/credentials.json.
 
 Google account authorization is required the first time running the program (when modifying calendar).
 
-Tests:
+## Tests
 From the repository root, the command to run tests is:
 
 python -m pytest
@@ -74,8 +74,8 @@ requirements.txt: Python dependencies.
 | Student profiles | Complete |
 | Custom student input | Complete |
 | Daily study planning | Complete |
-| Google Calendar integration | Completed |
-| Automated testing | Completed |
+| Google Calendar integration | Complete |
+| Automated testing | Complete |
 
 ## Known Limitations
 Model probabilities are manually specified.
