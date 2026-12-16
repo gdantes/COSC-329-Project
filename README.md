@@ -78,10 +78,10 @@ requirements.txt: Python dependencies.
 | Automated testing | Complete |
 
 ## Known Limitations
-Model probabilities are manually specified.
-Mastery does not automatically update after study sessions.
-Utility weights are fixed.
-Calendar scheduling does not account for study breaks within sessions.
+- Model probabilities are manually specified.
+- Mastery does not automatically update after study sessions.
+- Utility weights are fixed.
+- Calendar scheduling does not account for study breaks within sessions.
 
 ## Known Bugs
 No known bugs at the time of submission.
