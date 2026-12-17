@@ -58,12 +58,12 @@ README.md
 requirements.txt
 ```
 
-profile/: Contains Google Calendar OAuth files. Created automatically if it does not already exist.
-tests/test_program.py: Contains automated tests for individual functions and model behaviour.
-.gitignore: Files ignored when commiting to github.
-model.py: Constructs the Bayesian Network, defines its conditional probability distributions, validates the model, and exports it as model.pkl.
-program.py: Performs inference, calculates utility, generates daily recommendations, and optionally integrates with Google Calendar.
-requirements.txt: Python dependencies.
+- profile/: Contains Google Calendar OAuth files. Created automatically if it does not already exist.
+- tests/test_program.py: Contains automated tests for individual functions and model behaviour.
+- .gitignore: Files ignored when commiting to github.
+- model.py: Constructs the Bayesian Network, defines its conditional probability distributions, validates the model, and exports it as model.pkl.
+- program.py: Performs inference, calculates utility, generates daily recommendations, and optionally integrates with Google Calendar.
+- requirements.txt: Python dependencies.
 
 ## Project Status
 | Feature | Status |
