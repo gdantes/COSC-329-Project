@@ -29,13 +29,13 @@ python program.py --write-calendar
 
 To enable calendar integration:
 
-Create a Google Cloud project.
-Enable the Google Calendar API.
-Configure an OAuth consent screen.
-Add the Google account that will be used for calendar authorization to the OAuth consent screen's Test users list.
-Create an OAuth client ID for a Desktop application.
-Download the credentials JSON file.
-Place the file at profile/credentials.json.
+- Create a Google Cloud project.
+- Enable the Google Calendar API.
+- Configure an OAuth consent screen.
+- Add the Google account that will be used for calendar authorization to the OAuth consent screen's Test users list.
+- Create an OAuth client ID for a Desktop application.
+- Download the credentials JSON file.
+- Place the file at profile/credentials.json.
 
 Google account authorization is required the first time running the program (when modifying calendar).
 
